@@ -6,7 +6,7 @@
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=ArpitKaushik2025&style=flat-square&color=blue" alt=""/>
+<img src="https://komarev.com/ghpvc/?username=arpit-ka&style=flat-square&color=blue" alt=""/>
 
 <br /><br />
 
@@ -46,10 +46,10 @@
 
 ### Enjoy seeing my contribution graph snake!
 
-![Snake animation](https://raw.githubusercontent.com/ArpitKaushik2025/ArpitKaushik2025/main/assets/snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/arpit-ka/arpit-ka/main/assets/snake-dark.svg)
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=ArpitKaushik2025&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" alt="ArpitKaushik2025's GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArpitKaushik2025&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="ArpitKaushik2025's GitHub Stats" />
-<img src="https://streak-stats.demolab.com?user=ArpitKaushik2025&theme=tokyonight&hide_border=true" alt="ArpitKaushik2025's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=arpit-ka&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" alt="ArpitKaushik2025's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpit-ka&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="ArpitKaushik2025's GitHub Stats" />
+<img src="https://streak-stats.demolab.com?user=arpit-ka&theme=tokyonight&hide_border=true" alt="ArpitKaushik2025's GitHub Stats" />
